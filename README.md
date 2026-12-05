@@ -1,4 +1,4 @@
-# Calthon
+# Caltthon1
 
 Calculadora de terminal feita em Python, com as quatro operações básicas.
 
